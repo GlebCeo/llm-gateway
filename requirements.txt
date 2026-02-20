@@ -1,0 +1,14 @@
+fastapi==0.104.1
+uvicorn==0.24.0
+httpx==0.25.1
+redis[hiredis]==5.0.1
+tenacity==8.2.3
+pydantic==2.5.2
+sqlalchemy==2.0.23
+asyncpg==0.29.0
+prometheus-fastapi-instrumentator==6.1.0
+opentelemetry-api
+opentelemetry-sdk
+opentelemetry-instrumentation-fastapi
+opentelemetry-instrumentation-httpx
+structlog==23.2.0
